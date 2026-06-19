@@ -198,13 +198,18 @@ Complete
 
 ![alt text](/images/image3.png)
 
-```text id="wlev5x"
-SensitiveData:S3Object/Multiple
-```
-```
----
+
 
 ### Ảnh 4: Email cảnh báo từ Amazon SNS
 
-    Ảnh chụp email nhận được từ Amazon SNS hoặc AWS Notifications.
+Ảnh chụp email nhận được từ Amazon SNS hoặc AWS Notifications.
+
 ![alt text](/images/image4.png)
+
+
+
+
+
+
+
+
